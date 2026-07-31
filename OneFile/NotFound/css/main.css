@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Permanent+Marker&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+.NotFound {
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+}
+
+
+.Error {
+    font-size: 100px;
+    font-weight: 400;
+    font-family: "Permanent Marker", sans-serif;
+    color: #212121;
+}
+
+.Found {
+    font-size: 30px;
+    font-weight: 900;
+    font-family: "Noto Sans JP", sans-serif;
+    margin-top: 44px;
+    color: #212121;
+}
+
+.Lorem {
+    font-size: 15px;
+    font-weight: 500;
+    color: #2121218C;
+    margin-top: 10px;
+}
+
